@@ -41,7 +41,6 @@ and co-founded MagicMujerES, a community for women in MTG.
 ### `~/network`
 
 [LinkedIn](YOUR_LINKEDIN_URL) ·
-[Instagram](https://instagram.com/playwithbeezz) ·
 [MagicMujerES](https://magicmujeres.es)
 
 ---
